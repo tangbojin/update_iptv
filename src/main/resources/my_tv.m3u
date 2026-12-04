@@ -112,13 +112,13 @@ http://jxcbn.ws-cdn.gitv.tv/hls/GUIZHD/index.m3u8?gMac=unknown&livodToken=c2389e
 #EXTINF:-1 tvg-name="贵州2" group-title="贵州频道" tvg-logo="https://mstatic.gzstv.com/media/streams/images/2021/01/04/SoNtDtRcuDbR.jpg",贵州-2
 http://pili-live-snapshot.live.v2gogo.com/v2gogo-live/e7b9e08f7f8d4e4ca4f41fa399aeae17.m3u8
 #EXTINF:-1 tvg-name="贵州3" group-title="贵州频道" tvg-logo="https://mstatic.gzstv.com/media/streams/images/2021/01/04/kq09201cePrU.jpg",贵州-3
-https://9bwaz8y2.gzstv.com/live/CH03_lo.m3u8?txSecret=4420c77206c8746133ac9d93bc8a3e28&txTime=6B12C6AB
+https://9bwaz8y2.gzstv.com/live/CH03_lo.m3u8?txSecret=1ecf46ad429f4ba68a10534b7c5ff8a5&txTime=6B1336CF
 #EXTINF:-1 tvg-name="贵州4" group-title="贵州频道" tvg-logo="https://mstatic.gzstv.com/media/streams/images/2021/01/04/TlQgNo6srb2p.jpg",贵州-4
-https://9bwaz8y2.gzstv.com/live/CH04_lo.m3u8?txSecret=52f053ff4e8b56bec96fa655e75f758a&txTime=6B12C6AB
+https://9bwaz8y2.gzstv.com/live/CH04_lo.m3u8?txSecret=f099967755bc1b493a683b9951a7e23a&txTime=6B1336CF
 #EXTINF:-1 tvg-name="贵州5" group-title="贵州频道" tvg-logo="https://mstatic.gzstv.com/media/streams/images/2021/01/04/fGTUM0FqTtzG.jpg",贵州-5
-https://9bwaz8y2.gzstv.com/live/CH05_lo.m3u8?txSecret=8eaa55d6377dd9876af90a79b95c14cc&txTime=6B12C6AC
+https://9bwaz8y2.gzstv.com/live/CH05_lo.m3u8?txSecret=50f8de9e513db1e99dae82fbc7aa3cfa&txTime=6B1336CF
 #EXTINF:-1 tvg-name="贵州6" group-title="贵州频道" tvg-logo="https://mstatic.gzstv.com/media/streams/images/2021/01/04/sz3062_R-Ma-.jpg",贵州-6
-https://9bwaz8y2.gzstv.com/live/CH06_lo.m3u8?txSecret=e574ceca6514ccdb6da2cfa1a3a0b0e1&txTime=6B12C6AC
+https://9bwaz8y2.gzstv.com/live/CH06_lo.m3u8?txSecret=19ee6ce4be7fc5b8b72233030837bcab&txTime=6B1336CF
 #EXTINF:-1 tvg-name="百姓关注大连线 "group-title="贵州频道",百姓关注大连线
 rtmp://pili-publish.live.v2gogo.com/v2gogo-live/4af2bde4a4ad4f5fba9679c7d7964f06?key=5a4fc487fc095c4b
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视频道",辽宁卫视
